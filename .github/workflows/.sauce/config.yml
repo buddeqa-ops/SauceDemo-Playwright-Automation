@@ -1,0 +1,19 @@
+apiVersion: v1alpha
+kind: playwright
+
+sauce:
+  region: us-west-1
+
+playwright:
+  version: 1.65.1
+
+rootDir: ../
+
+suites:
+  - name: "SauceDemo Login Tests"
+    testMatch:
+      - "tests/login.spec.ts"
+      -"tests/products.spec.ts"
+      -"tests/cart.spec.ts"
+    platformName: "Windows 11"
+    browserName: "chromium"
