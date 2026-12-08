@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
   "keywords": [],
   "type": "module",
   "devDependencies": {
@@ -11,5 +10,11 @@
     "@types/node": "^26.6.6",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2"
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:login": "playwright test tests/login.spec.ts",
+    "report": "playwright show-report"
   }
 }
+

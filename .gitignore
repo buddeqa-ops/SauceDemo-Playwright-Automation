@@ -1,8 +1,26 @@
-
-# Playwright
 node_modules/
-/test-results/
-/playwright-report/
+
+# Playwright reports
+playwright-report/
+test-results/
+playwright/.cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Sauce Labs credentials
+.sauce/accessKey
+
+# Debugging
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+# Playwright
+
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/

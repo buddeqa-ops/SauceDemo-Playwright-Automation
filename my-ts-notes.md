@@ -58,3 +58,14 @@ const sortedProducts = [...products].sort();
 3. p.replace('$', '')
 - replace() removes the $ symbol.
 - '' means replace it with nothing.
+
+
+Command	Purpose
+git status	Check modified files
+git add .	Stage changes
+git commit -m "message"	Save changes
+git push	Upload changes
+git pull	Download latest changes
+git log --oneline	View commit history
+git branch	View branches
+git diff	See code changes
